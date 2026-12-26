@@ -146,8 +146,8 @@ Also worth a look: **[InvestAI](https://github.com/Harrish-Raja/Guvi_Hackathon_A
 |---|---|:---:|
 | 🥇 **Best Paper Award**: *Scalable Pothole Detection System for Urban Road Networks* | IEEE conference | 2025 |
 | 🏅 **Top 15 Finalist**, 24-Hour Hackathon League | GUVI-HCL | 2025 |
-| ☁️ **OCI Certified AI Foundations Associate** | Oracle | – |
-| ☁️ **OCI Certified Foundations Associate** | Oracle | – |
+| ☁️ **OCI Certified AI Foundations Associate** | Oracle | 2026 |
+| ☁️ **OCI Certified Foundations Associate** | Oracle | 2026 |
 
 ---
 
